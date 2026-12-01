@@ -53,3 +53,11 @@ HWID: BFEBFBFF00020652;1ZHRR04L6VU
 Number of users: 2
 Currently open: 0
 Subscription days: 30
+
+the name: kaido
+user: 123321
+password: 123321
+HWID: BFEBFBFF000306C3;2UA52632J0
+Number of users: 1
+Currently open: 0
+Subscription days: 30
