@@ -1,0 +1,5 @@
+user: yourname
+password: yourpass
+HWID: الصقته هنا
+Number of users: 2
+Subscription days: 30
