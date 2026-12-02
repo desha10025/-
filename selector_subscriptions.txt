@@ -1,5 +1,5 @@
-user: yourname
-password: yourpass
-HWID: الصقته هنا
+user:123
+password:123
+HWID:BFEBFBFF000206A7;CZC2296ZJC
 Number of users: 2
 Subscription days: 30
