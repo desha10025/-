@@ -1,0 +1,6 @@
+User: 321
+The name: جهازي التانى
+Password: 321
+HWID: 178BFBFF00100F43;2UA1170NTW
+Number of users: 2
+Subscription days: 30
