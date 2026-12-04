@@ -15,3 +15,7 @@ Password: 123
 HWID: BFEBFBFF000206A7;CZC2296ZJC
 Number of users: 2
 Subscription days: 30
+Started: 2026-12-04 10:42 UTC (1796380972)
+Currently open: 1
+Sessions: bfebfbff000206a7;czc2296zjc~1796380972
+Version: 1.1
