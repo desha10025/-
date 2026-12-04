@@ -7,3 +7,10 @@ Subscription days: 30
 Started: 2026-12-03 11:50 UTC (1796298610)
 Currently open: 0
 Sessions:
+
+User: 123
+The name: 1111
+Password: 123
+HWID: BFEBFBFF000206A7;CZC2296ZJC
+Number of users: 2
+Subscription days: 30
