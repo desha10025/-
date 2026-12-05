@@ -59,7 +59,7 @@ user: 123321
 password: 123321
 HWID: BFEBFBFF000306C3;2UA52632J0
 Number of users: 1
-Currently open: 1
+Currently open: 0
 Subscription days: 30
 Started: 2026-12-01 18:00 UTC (1796148017)
-Sessions: bfebfbff000306c3;2ua52632j0~1796465356
+Sessions: 
