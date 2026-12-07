@@ -19,3 +19,10 @@ Started: 2026-12-05 18:57 UTC (1796497021)
 Currently open: 0
 Sessions: 
 Version: 1.1
+
+User: besoo1man99
+The name: بيسو الفاير
+Password: besoo1man99
+HWID: 178BFBFF00860F01;PF33J579
+Number of users: 2
+Subscription days: 10
