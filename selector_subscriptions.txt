@@ -27,6 +27,6 @@ HWID: 178BFBFF00860F01;PF33J579
 Number of users: 2
 Subscription days: 10
 Started: 2026-12-07 16:39 UTC (1796661585)
-Currently open: 1
-Sessions: 178bfbff00860f01;pf33j579~1797010718
+Currently open: 0
+Sessions: 
 Version: 1.1
