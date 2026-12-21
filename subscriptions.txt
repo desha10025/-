@@ -69,7 +69,7 @@ user: 555
 password: 555
 HWID: 178BFBFF00810F81;PJBVR00WBDS1WW
 Number of users: 2
-Currently open: 0
+Currently open: 1
 Subscription days: 3
 Started: 2026-12-20 21:14 UTC (1797801243)
-Sessions: 
+Sessions: 178bfbff00810f81;pjbvr00wbds1ww~1797880512
