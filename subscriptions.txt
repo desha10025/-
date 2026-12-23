@@ -41,10 +41,10 @@ user: 321
 password: 321
 HWID: 178BFBFF00100F43;2UA1170NTW
 Number of users: 2
-Currently open: 1
+Currently open: 0
 Subscription days: unlimited
 Started: 2026-12-23 15:57 UTC (1798041432)
-Sessions: 178bfbff00100f43;2ua1170ntw~1798046772
+Sessions: 
 
 the name: اسامه المتنيك
 user: 159
